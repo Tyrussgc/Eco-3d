@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ECO 3D — Filamento para impresión 3D con caucho de llantas recicladas</title>
+  <meta name="description" content="ECO 3D es un filamento para impresión 3D con 40 % de caucho de neumáticos fuera de uso, producido en Itagüí, Antioquia.">
+  <meta name="theme-color" content="#0e1512">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- ============ CABECERA ============ -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Principal">
+      <a class="logo" href="#inicio">ECO<span>3D</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+      <ul class="nav-links" id="menu">
+        <li><a href="#producto">Producto</a></li>
+        <li><a href="#composicion">Composición</a></li>
+        <li><a href="#propiedades">Propiedades</a></li>
+        <li><a href="#reincorporacion">Caucho NFU</a></li>
+        <li><a href="#ventajas">Por qué ECO 3D</a></li>
+        <li><a href="#galeria">Prototipos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Filamento para impresión 3D</p>
+          <h1>Imprime con <em>llantas</em> que ya rodaron.</h1>
+          <p class="lead">ECO 3D mezcla polipropileno con 40 % de caucho recuperado de neumáticos fuera de uso. Material sostenible, hecho en Antioquia.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#composicion">Descubre qué lo hace distinto</a>
+            <a class="btn" href="#galeria">Ver prototipos</a>
+          </div>
+        </div>
+
+        <!-- Imagen principal con puntos interactivos.
+             Para usar tu foto: descomenta la etiqueta <img> y borra el <svg class="art">. -->
+        <div>
+          <div class="media-frame" id="hero-media">
+            <!-- <img src="assets/images/hero.jpg" alt="Carrete de filamento ECO 3D"> -->
+            <svg class="art" viewBox="0 0 400 400" role="img" aria-label="Ilustración de un carrete de filamento ECO 3D">
+              <defs>
+                <radialGradient id="g-disc" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#2a3b33"/><stop offset="1" stop-color="#16201b"/></radialGradient>
+                <pattern id="flecks" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.6" fill="#0b0f0d"/><circle cx="10" cy="10" r="1.2" fill="#0b0f0d"/></pattern>
+              </defs>
+              <circle cx="200" cy="200" r="168" fill="url(#g-disc)" stroke="#2a3b33" stroke-width="3"/>
+              <circle cx="200" cy="200" r="136" fill="#9fb3a7" opacity=".16"/>
+              <circle cx="200" cy="200" r="132" fill="#3a463f"/>
+              <circle cx="200" cy="200" r="132" fill="url(#flecks)"/>
+              <circle cx="200" cy="200" r="132" fill="none" stroke="#b6f24a" stroke-width="2" stroke-dasharray="3 7" opacity=".5"/>
+              <circle cx="200" cy="200" r="92" fill="none" stroke="#2a3b33" stroke-width="3"/>
+              <circle cx="200" cy="200" r="62" fill="#0e1512" stroke="#2a3b33" stroke-width="3"/>
+              <circle cx="200" cy="200" r="22" fill="#16201b" stroke="#b6f24a" stroke-width="2"/>
+              <text x="200" y="194" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" fill="#eaf0ec">ECO</text>
+              <text x="200" y="224" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" fill="#b6f24a">3D</text>
+            </svg>
+            <!-- Los puntos interactivos se crean desde js/data.js (productHotspots) -->
+          </div>
+          <p class="hint note">Pasa el ratón (o toca) los puntos para descubrir datos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CIFRAS ============ -->
+    <section class="stats" aria-label="Cifras clave">
+      <div class="container stats-grid">
+        <div class="stat"><span class="stat-num"><span data-count="40">40</span> %</span><span class="stat-label">de caucho NFU en cada carrete</span></div>
+        <div class="stat"><span class="stat-num"><span data-count="400">400</span> g</span><span class="stat-label">de caucho recuperado por kg de filamento</span></div>
+        <div class="stat"><span class="stat-num"><span data-count="1">1</span> kg</span><span class="stat-label">por carrete, empacado al vacío</span></div>
+        <div class="stat"><span class="stat-num">Itagüí</span><span class="stat-label">producción local en Antioquia</span></div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTO ============ -->
+    <section class="section" id="producto">
+      <div class="container split">
+        <div class="section-head reveal">
+          <p class="eyebrow">El producto</p>
+          <h2>¿Qué es ECO 3D?</h2>
+          <p class="muted">Es un filamento termoplástico para impresoras 3D de extrusión (FDM) que incorpora caucho micronizado de neumáticos fuera de uso (NFU) en una matriz de polipropileno.</p>
+          <p class="muted">Convierte un residuo difícil de reprocesar en un material útil para fabricar piezas, prototipos y herramientas, y mantiene el caucho dentro de una cadena productiva en lugar de dejarlo abandonado o quemado.</p>
+        </div>
+        <!-- Segunda imagen o video del producto (opcional) -->
+        <div class="reveal">
+          <div class="media-frame" data-slot="producto" style="aspect-ratio: 4 / 3">
+            <!-- <img src="assets/images/producto.jpg" alt="Descripción de la imagen"> -->
+            <!-- <video src="assets/videos/producto.mp4" poster="assets/images/producto.jpg" controls muted playsinline></video> -->
+            <div class="placeholder"><strong>Espacio para tu imagen o video</strong><span>Guarda el archivo en <code>assets/images/producto.jpg</code> y descomenta la línea de arriba en <code>index.html</code>.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPOSICIÓN ============ -->
+    <section class="section section--alt" id="composicion">
+      <div class="container split">
+        <div class="donut-wrap reveal">
+          <div class="donut" id="donut" aria-label="Gráfico de composición: pasa el ratón sobre cada parte">
+            <svg viewBox="0 0 200 200" id="donut-svg" role="img" aria-label="Composición: 40 % caucho NFU, 58 % polipropileno, 2 % compatibilizante"></svg>
+            <div class="donut-center" aria-live="polite"><b id="donut-pct">100 %</b><span id="donut-name">ECO 3D</span></div>
+          </div>
+          <p class="note">Pasa el ratón por el círculo o por la lista.</p>
+        </div>
+        <div>
+          <div class="section-head reveal">
+            <p class="eyebrow">Composición</p>
+            <h2>Qué hay dentro de cada carrete</h2>
+            <p class="muted">Tres ingredientes, dosificados con precisión para que el caucho y el plástico trabajen juntos.</p>
+          </div>
+          <div class="legend reveal" id="legend"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROPIEDADES FÍSICAS ============ -->
+    <section class="section" id="propiedades">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Propiedades físicas</p>
+          <h2>El material, medido</h2>
+          <p class="muted">Pasa el ratón por cada tarjeta para ver qué significa la propiedad y con qué norma se ensaya.</p>
+        </div>
+        <div class="grid grid--4" id="props"></div>
+        <p class="note" style="margin-top:22px">Los valores aparecen cuando se cargan los resultados de laboratorio en <code>js/data.js</code>.</p>
+      </div>
+    </section>
+
+    <!-- ============ REINCORPORACIÓN DEL CAUCHO NFU ============ -->
+    <section class="section section--alt" id="reincorporacion">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Reincorporación del caucho NFU</p>
+          <h2>De la llanta al filamento</h2>
+          <p class="muted">Cinco pasos para darle una segunda vida al caucho. Pasa el ratón por cada paso.</p>
+        </div>
+        <div class="steps reveal" id="steps"></div>
+
+        <div class="explorer reveal">
+          <div>
+            <h3>¿Cuánto caucho recuperado podría incorporarse?</h3>
+            <p class="note" style="margin-top:6px">Proyección del estudio financiero según la producción anual. Es un escenario proyectado, no un dato medido.</p>
+          </div>
+          <div class="tabs" role="tablist" id="year-tabs" aria-label="Año de operación"></div>
+          <div class="explorer-out" aria-live="polite">
+            <div><div class="out-num" id="out-kg">—</div><div class="muted">kg de filamento al año</div></div>
+            <div><div class="out-num" id="out-nfu">—</div><div class="muted">kg de caucho NFU incorporados</div></div>
+            <div><div class="out-num" id="out-spools">—</div><div class="muted">carretes de 1 kg</div></div>
+          </div>
+          <div class="bar" aria-hidden="true"><i id="out-bar"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POR QUÉ ELEGIR ECO 3D ============ -->
+    <section class="section" id="ventajas">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Por qué elegir ECO 3D</p>
+          <h2>Imprimir con propósito</h2>
+          <p class="muted">Razones para elegirlo frente a un filamento convencional.</p>
+        </div>
+        <div class="grid grid--3" id="advantages"></div>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="section section--alt" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Prototipos</p>
+          <h2>Hecho con ECO 3D</h2>
+          <p class="muted">Piezas impresas y proceso real. Haz clic en una imagen para ampliarla.</p>
+        </div>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section" id="contacto">
+      <div class="container contact-grid">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2>Pruébalo en tu impresora</h2>
+          <p class="muted">¿Quieres una muestra o cotizar un pedido? Escríbenos.</p>
+          <p id="contact-info" class="muted"></p>
+        </div>
+        <form class="form reveal" id="contact-form">
+          <label class="field">Nombre<input name="nombre" required autocomplete="name"></label>
+          <label class="field">Correo<input name="correo" type="email" required autocomplete="email"></label>
+          <label class="field">Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+          <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+          <p class="note">Se abrirá tu aplicación de correo con el mensaje listo para enviar.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span><strong>ECO 3D</strong> · Filamento con caucho de llantas recicladas</span>
+      <span id="footer-city"></span>
+    </div>
+  </footer>
+
+  <!-- Ventana para ampliar imágenes y videos -->
+  <dialog class="lightbox" id="lightbox" aria-label="Vista ampliada">
+    <button class="btn lightbox-close" id="lightbox-close" aria-label="Cerrar">✕</button>
+    <div class="lightbox-body" id="lightbox-body"></div>
+    <div class="lightbox-cap" id="lightbox-cap"></div>
+  </dialog>
+
+  <noscript><p style="padding:24px;text-align:center">Activa JavaScript para ver el contenido interactivo de ECO 3D.</p></noscript>
+
+  <!-- Scripts (sin módulos ES, funciona también al abrir index.html con doble clic) -->
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/hotspots.js"></script>
+  <script src="js/composition.js"></script>
+  <script src="js/properties.js"></script>
+  <script src="js/impact.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

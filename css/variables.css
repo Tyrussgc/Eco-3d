@@ -1,0 +1,25 @@
+/* ==========================================================
+   variables.css — Colores, tipografía y medidas de ECO 3D.
+   Cambia aquí la paleta y se actualiza todo el sitio.
+   ========================================================== */
+:root {
+  --bg: #0e1512;
+  --surface: #16201b;
+  --surface-2: #1d2a24;
+  --line: #2a3b33;
+  --text: #eaf0ec;
+  --muted: #9db0a6;
+
+  --c-nfu: #b6f24a;      /* caucho NFU (acento principal) */
+  --c-pp: #5bc0be;       /* polipropileno */
+  --c-add: #e8b04a;      /* aditivo PP-g-MA */
+  --on-accent: #0e1512;  /* texto sobre un acento claro */
+
+  --font-head: 'Space Grotesk', Arial, sans-serif;
+  --font-body: 'Inter', Arial, sans-serif;
+
+  --radius: 18px;
+  --maxw: 1180px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
