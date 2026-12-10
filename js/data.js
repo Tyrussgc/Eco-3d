@@ -43,27 +43,25 @@ const ECO3D = {
   ],
 
   /* ---------- Propiedades físicas ----------
-     value: null  → muestra “Por medir”.
-     Cuando tengas el dato de laboratorio escribe, por ejemplo:
-        value: 28, max: 60      (max es solo para dibujar la barra)
-     unit y standard (norma de ensayo) ya están listos. */
+     Los rangos se muestran directamente en value. Si se dispone de un
+     valor único y un máximo, max puede usarse para dibujar la barra. */
   properties: [
-    { id: 'tension', name: 'Resistencia a la tracción', value: null, max: null, unit: 'MPa', standard: 'ASTM D638',
-      why: 'Cuánta fuerza de estiramiento aguanta una pieza antes de romperse.' },
-    { id: 'elong', name: 'Elongación a la rotura', value: null, max: null, unit: '%', standard: 'ASTM D638',
-      why: 'Cuánto se puede estirar antes de romperse. El caucho suele aportar flexibilidad.' },
-    { id: 'shore', name: 'Dureza Shore', value: null, max: null, unit: 'Shore', standard: 'ASTM D2240',
-      why: 'Qué tan blanda o dura se siente la pieza al presionarla.' },
-    { id: 'impact', name: 'Resistencia al impacto', value: null, max: null, unit: 'kJ/m²', standard: 'ISO 179 / ASTM D256',
-      why: 'Capacidad de absorber golpes sin quebrarse.' },
-    { id: 'flex', name: 'Módulo de flexión', value: null, max: null, unit: 'MPa', standard: 'ASTM D790',
-      why: 'Rigidez de la pieza: qué tanto se dobla al aplicarle carga.' },
-    { id: 'dens', name: 'Densidad', value: null, max: null, unit: 'g/cm³', standard: 'ASTM D792',
-      why: 'Peso del material por volumen; influye en el peso final de tus piezas.' },
-    { id: 'temp', name: 'Temperatura de impresión', value: null, max: null, unit: '°C', standard: 'Prueba de impresión',
-      why: 'Rango recomendado de la boquilla para obtener buena adhesión entre capas.' },
-    { id: 'diam', name: 'Diámetro del filamento', value: null, max: null, unit: 'mm', standard: 'Control dimensional',
-      why: 'Un diámetro constante (por ejemplo 1,75 mm [confirmar]) evita atascos y fallas de extrusión.' }
+    { id: 'tension', name: 'Resistencia a la tracción', value: '18–22', max: null, unit: 'MPa', standard: 'ASTM D638',
+      why: 'El agente compatibilizante (PP-g-MA) fortalece la unión entre el caucho y el polipropileno, evitando fracturas prematuras al someter la pieza a estiramiento.' },
+    { id: 'elong', name: 'Elongación a la rotura', value: '150–200', max: null, unit: '%', standard: 'ASTM D638',
+      why: 'Permite que las piezas se estiren y flexionen sin quebrarse, recuperando su forma con facilidad después de ser comprimidas.' },
+    { id: 'shore', name: 'Dureza Shore', value: '92A–95A', max: null, unit: '', standard: 'ASTM D2240',
+      why: 'Textura semiflexible comparable al TPU comercial: lo bastante firme para fluir sin atascos en la impresora y resistente al desgaste.' },
+    { id: 'impact', name: 'Resistencia al impacto', value: '25–35', max: null, unit: 'kJ/m² (Izod)', standard: 'ISO 179 / ASTM D256',
+      why: 'El 40 % de caucho micronizado de neumático absorbe golpes fuertes y amortigua vibraciones mucho mejor que un plástico rígido estándar.' },
+    { id: 'flex', name: 'Módulo de flexión', value: '450–650', max: null, unit: 'MPa', standard: 'ASTM D790',
+      why: 'Combina estabilidad estructural con elasticidad controlada, ideal para piezas funcionales, soportes y protectores sometidos a doblez.' },
+    { id: 'dens', name: 'Densidad', value: '1,00', max: null, unit: 'g/cm³', standard: 'ASTM D792',
+      why: 'Más liviano que el PLA o el TPU tradicionales, lo que ofrece mayor rendimiento en metros de filamento por cada carrete de 1 kg.' },
+    { id: 'temp', name: 'Temperatura de impresión', value: '170–200', max: null, unit: '°C', standard: 'Prueba de impresión',
+      why: 'Extrusión estable a temperaturas moderadas en impresoras FDM convencionales, sin necesidad de hotends de alta temperatura.' },
+    { id: 'diam', name: 'Diámetro del filamento', value: '1,75 ± 0,03', max: null, unit: 'mm', standard: 'Control dimensional',
+      why: 'Monitoreado en línea con micrómetro láser bidireccional para garantizar capas uniformes y alimentación constante (opción industrial en 2,85 mm).' }
   ],
 
   /* ---------- Proceso: de la llanta al filamento ---------- */
@@ -90,8 +88,8 @@ const ECO3D = {
     { icon: '🌱', title: 'Menos polímero virgen', text: 'Por cada kg de filamento se reemplazan cerca de 400 g de plástico por caucho recuperado.' },
     { icon: '🏭', title: 'Producido en Antioquia', text: 'Fabricación en Itagüí, con cadena de suministro regional.' },
     { icon: '📦', title: 'Listo para guardar', text: 'Empaque al vacío con gel de sílice para conservarlo seco hasta que lo uses.' },
-    { icon: '🛠️', title: 'Pensado para piezas flexibles y resistentes', text: 'El caucho busca aportar tenacidad y flexibilidad. Datos de laboratorio: [por validar].', pending: true },
-    { icon: '💰', title: 'Precio competitivo', text: 'Rango de venta propuesto: $60.000 a $75.000 COP por kg. [confirmar precio final]', pending: true }
+    { icon: '🛠️', title: 'Pensado para piezas flexibles y resistentes', text: 'El caucho busca aportar tenacidad y flexibilidad.' },
+    { icon: '💰', title: 'Precio competitivo', text: 'Rango de venta propuesto: $60.000 a $75.000 COP por kg.'}
   ],
 
   /* ---------- Galería de prototipos ----------
@@ -101,8 +99,12 @@ const ECO3D = {
      poster = imagen de portada del video (opcional). */
   gallery: [
     { type: 'image', src: 'assets/images/prototipo-01.jpg', title: 'Prototipo 01', caption: '[Describe qué se imprimió y qué la hace especial]', wide: true },
-    { type: 'image', src: 'assets/images/prototipo-02.jpg', title: 'Prototipo 02', caption: '[Dato interesante de esta pieza]' },
-    { type: 'video', src: 'assets/videos/impresion-01.mp4', poster: 'assets/images/impresion-01.jpg', title: 'Imprimiendo con ECO 3D', caption: '[Qué se ve en el video]' },
+    { type: 'image', src: 'assets/images/Mezcladora.jpeg', title: 'Mezcladora', caption: 'Proceso de mezclado del material' },
+    { type: 'image', src: 'assets/images/Tolva deshumidificadora.jpeg', title: 'Tolva deshumidificadora', caption: 'Preparación del material antes de la extrusión' },
+    { type: 'video', src: 'assets/videos/impresion-01.mp4', title: 'Imprimiendo con ECO 3D', caption: 'Proceso de impresión del material' },
+    { type: 'video', src: 'assets/videos/Grabación Esfera.mp4', title: 'Prototipo esfera', caption: 'Prueba de impresión de una esfera' },
+    { type: 'video', src: 'assets/videos/Grabación Orugas Rober.mp4', title: 'Prototipo de orugas', caption: 'Prueba de impresión de orugas' },
+    { type: 'video', src: 'assets/videos/Grabación Persiana Panal.mp4', title: 'Persiana panal', caption: 'Prueba de impresión de una persiana tipo panal' },
     { type: 'image', src: 'assets/images/filamento-detalle.jpg', title: 'Detalle del filamento', caption: '[Partículas de caucho visibles en el hilo]' },
     { type: 'image', src: 'assets/images/carrete.jpg', title: 'Carrete de 1 kg', caption: '[Empaque, etiqueta, presentación]' }
   ]
