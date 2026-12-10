@@ -37,7 +37,7 @@ const ECO3D = {
      Cuando pongas tu foto real, ajusta x e y a donde quieras cada punto. */
   productHotspots: [
     { x: 50, y: 74, title: 'Carrete de 1 kg', text: 'Cada carrete contiene cerca de 400 g de caucho de llantas fuera de uso (40 % de la mezcla).' },
-    { x: 84, y: 30, title: 'Filamento', text: 'Polipropileno con partículas de caucho micronizado. Aspecto y acabado: [describir con el prototipo real].' },
+    { x: 84, y: 30, title: 'Filamento', text: 'Polipropileno con partículas de caucho micronizado. Aspecto y acabado: color negro, textura lisa, resistente y flexible.' },
     { x: 20, y: 70, title: 'Empaque protector', text: 'Se entrega con empaque al vacío y gel de sílice para proteger el material de la humedad.' },
     { x: 18, y: 24, title: 'Hecho en Itagüí', text: 'Se produce en Itagüí, Antioquia, con caucho recuperado de la región.' }
   ],
@@ -98,7 +98,7 @@ const ECO3D = {
      type: 'image' | 'video'. wide: true hace la tarjeta más ancha.
      poster = imagen de portada del video (opcional). */
   gallery: [
-    { type: 'image', src: 'assets/images/prototipo-01.jpg', title: 'Prototipo 01', caption: '[Describe qué se imprimió y qué la hace especial]', wide: true },
+    { type: 'image', src: 'assets/images/prototipo-01.jpg', title: 'Prototipo 01', caption: 'Prototipo de un objeto funcional como un casco con un diseño innovador, estético y resistente', wide: true },
     { type: 'image', src: 'assets/images/Mezcladora.jpeg', title: 'Mezcladora', caption: 'Proceso de mezclado del material' },
     { type: 'image', src: 'assets/images/Tolva deshumidificadora.jpeg', title: 'Tolva deshumidificadora', caption: 'Preparación del material antes de la extrusión' },
     { type: 'video', src: 'assets/videos/impresion-01.mp4', title: 'Imprimiendo con ECO 3D', caption: 'Proceso de impresión del material' },
