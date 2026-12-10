@@ -1,6 +1,21 @@
 /* layout.css — estructura: cabecera, secciones, rejillas, pie */
 .container { width: min(100% - 2 * var(--gutter), var(--maxw)); margin-inline: auto; }
 .section { padding-block: clamp(64px, 10vw, 120px); }
+.section--bobina {
+  background-color: var(--bg);
+  background-image: url('../assets/images/Bobina%20ECO%203D%20sobre%20fondo%20oscuro.png');
+  background-size: cover;
+  background-position: center;
+}
+.section--bobina-verde {
+  background-color: var(--bg);
+  background-image: linear-gradient(rgba(0, 0, 0, .2), rgba(0, 0, 0, .2)), url('../assets/images/Bobina%20ECO%203D%20en%20verde%20profundo%20(1).png');
+  background-size: cover;
+  background-position: center;
+}
+.section--bobina-verde-strong {
+  background-image: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)), url('../assets/images/Bobina%20ECO%203D%20en%20verde%20profundo%20(1).png');
+}
 .section--alt { background: var(--surface); border-block: 1px solid var(--line); }
 .section-head { max-width: 720px; margin-bottom: clamp(32px, 5vw, 56px); display: grid; gap: 14px; }
 
@@ -23,6 +38,11 @@
 
 /* Hero */
 .hero { padding-block: clamp(48px, 8vw, 96px); }
+.hero--filamento {
+  background-image: url('../assets/images/Bobina ECO 3D en verde oscuro.png');
+  background-size: cover;
+  background-position: center;
+}
 .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(32px, 6vw, 72px); align-items: center; }
 .hero-copy { display: grid; gap: 24px; }
 .hero-copy h1 em { font-style: normal; color: var(--c-nfu); }
