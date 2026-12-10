@@ -105,7 +105,7 @@ const ECO3D = {
     { type: 'video', src: 'assets/videos/Grabación Esfera.mp4', title: 'Prototipo esfera', caption: 'Prueba de impresión de una esfera' },
     { type: 'video', src: 'assets/videos/Grabación Orugas Rober.mp4', title: 'Prototipo de orugas', caption: 'Prueba de impresión de orugas' },
     { type: 'video', src: 'assets/videos/Grabación Persiana Panal.mp4', title: 'Persiana panal', caption: 'Prueba de impresión de una persiana tipo panal' },
-    { type: 'image', src: 'assets/images/filamento-detalle.jpg', title: 'Detalle del filamento', caption: '[Partículas de caucho visibles en el hilo]' },
-    { type: 'image', src: 'assets/images/carrete.jpg', title: 'Carrete de 1 kg', caption: '[Empaque, etiqueta, presentación]' }
+    { type: 'image', src: 'assets/images/filamento-detalle.jpg', title: 'Detalle del filamento', caption: 'Diámetro 1.75 mm, encapsulado Térmicamente ' },
+    { type: 'image', src: 'assets/images/carrete.jpg', title: 'Carrete de 1 kg', caption: 'ECO-FLEX-PRO, 1 KG' }
   ]
 };
